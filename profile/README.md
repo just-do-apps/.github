@@ -18,6 +18,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/just-do-apps/Just-Todo-Releases"><strong>Just Todo</strong></a> &nbsp; <a href="https://github.com/just-do-apps/Just-Todo-Releases/releases/download/v1.3.1/JustTodo-1.3.1.dmg">Download DMG ↓</a> &nbsp; · &nbsp; <a href="https://github.com/just-do-apps/Just-Todo-Releases/releases/tag/v1.3.1">v1.3.1</a><br>
+  <a href="https://github.com/just-do-apps/Just-Shot-Releases"><strong>Just Shot</strong></a> &nbsp; <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/download/v1.0.2/JustShot-1.0.2.dmg">Download DMG ↓</a> &nbsp; · &nbsp; <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/tag/v1.0.2">v1.0.2</a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.svg">
     <img src="assets/next.svg" width="176" alt="Just …">
