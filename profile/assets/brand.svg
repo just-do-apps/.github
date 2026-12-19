@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title" width="320" height="112" viewBox="0 0 320 112">
+<title id="title">Just Do</title>
+<style>
+text { font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif; }
+path,polyline {stroke-linejoin:round;stroke-linecap:round}
+
+.todo,.box,.tick,.blip,.lines,.pop{animation-duration:6s;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+.todo{opacity:0;animation-name:list}
+@keyframes list{0%,8%,51%,100%{opacity:0}14%,42%{opacity:1}}
+.box{animation-name:frame}
+@keyframes frame{0%,6%,59%,100%{transform:scale(1);opacity:1}14%,40%{transform:scale(1.33);opacity:0}52%{transform:scale(.94);opacity:1}}
+.tick{stroke-dasharray:346;animation-name:check}
+@keyframes check{
+0%,6%,57%,100%{transform:translate(0,0) scale(1);stroke:#fff;stroke-dashoffset:0}
+11%{stroke-dashoffset:346;transform:scale(.7)}15%,22%{transform:translate(-198px,-118px) scale(.5);stroke:#000;stroke-dashoffset:346}
+32%,41%{transform:translate(-198px,-118px) scale(.5);stroke:#000;stroke-dashoffset:0}
+49%{transform:translate(0,0) scale(1.13);stroke:#fff;stroke-dashoffset:0}}
+.pop{transform-origin:56px 56px;animation-name:bop}
+@keyframes bop{0%,47%,60%,100%{transform:scale(1)}52%{transform:scale(1.055)}}
+.lines{stroke-dasharray:354;animation-name:bars}
+@keyframes bars{0%,12%,51%,100%{stroke-dashoffset:354}22%,40%{stroke-dashoffset:0}}
+.blip{opacity:0;animation-name:ping}
+@keyframes ping{0%,49%,62%,100%{opacity:0;transform:scale(.76)}54%{opacity:1;transform:scale(1)}61%{opacity:0;transform:scale(1.13)}}
+
+@media (prefers-reduced-motion: reduce) { * {animation:none!important} }
+</style>
+
+<g class="pop">
+<rect x="14" y="14" width="84" height="84" rx="19" fill="#060606" stroke="#060606" stroke-width="1.5"/>
+<g transform="translate(56 56) scale(.105)" stroke="#fff" fill="none">
+<g class="todo"><circle cx="-198" cy="-118" r="85" fill="white"/><circle cx="-198" cy="118" r="66" stroke-width="38"/>
+<path class="lines" d="M-50 -118H255M-50 118H255" stroke-width="43"/></g>
+<path class="box" d="M-252 -80V-126A64 64 0 0 1 -188 -190H-110 M110 -190H188A64 64 0 0 1 252 -126V-80 M252 80V126A64 64 0 0 1 188 190H110 M-110 190H-188A64 64 0 0 1 -252 126V80" stroke-width="48"/>
+<path class="tick" d="M-115 -2L-32 81L117 -89" stroke-width="58"/>
+</g></g>
+<g transform="translate(56 56)" stroke="#101113" stroke-width="3.2"><path class="blip" d="M-44 -44l-6 -6M-29 -50l-2 -6M-50 -29l-6 -2M38 47l5 6M47 36l7 3"/></g>
+<text fill="#101113" x="119" y="77" font-size="61" font-weight="790" letter-spacing="-2.7" word-spacing="2">Just Do</text>
+</svg>
