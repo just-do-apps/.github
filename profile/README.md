@@ -18,8 +18,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/just-do-apps/Just-Todo-Releases"><strong>Just Todo</strong></a> &nbsp; <a href="https://github.com/just-do-apps/Just-Todo-Releases/releases/latest/download/JustTodo.dmg">Download DMG ↓</a> &nbsp; · &nbsp; <a href="https://github.com/just-do-apps/Just-Todo-Releases/releases/latest">Latest release</a><br>
-  <a href="https://github.com/just-do-apps/Just-Shot-Releases"><strong>Just Shot</strong></a> &nbsp; <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/latest/download/JustShot.dmg">Download DMG ↓</a> &nbsp; · &nbsp; <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/latest">Latest release</a>
+  <a href="https://github.com/just-do-apps/Just-Todo-Releases"><strong>Just Todo</strong></a>
+  <a href="https://github.com/just-do-apps/Just-Todo-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/just-do-apps/Just-Todo-Releases?label=&amp;color=494a50&amp;style=flat" alt="Just Todo latest release" align="absmiddle"></a>
+  &nbsp; <a href="https://github.com/just-do-apps/Just-Todo-Releases/releases/latest/download/JustTodo.dmg">Download DMG ↓</a><br>
+  <a href="https://github.com/just-do-apps/Just-Shot-Releases"><strong>Just Shot</strong></a>
+  <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/just-do-apps/Just-Shot-Releases?label=&amp;color=494a50&amp;style=flat" alt="Just Shot latest release" align="absmiddle"></a>
+  &nbsp; <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/latest/download/JustShot.dmg">Download DMG ↓</a>
 </p>
 
 <p align="center">
