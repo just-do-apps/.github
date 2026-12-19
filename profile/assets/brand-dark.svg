@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title" width="320" height="112" viewBox="0 0 320 112">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title" width="338" height="112" viewBox="0 0 338 112">
 <title id="title">Just Do</title>
 <style>
 text { font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif; }
@@ -34,5 +34,5 @@ path,polyline {stroke-linejoin:round;stroke-linecap:round}
 <path class="tick" d="M-115 -2L-32 81L117 -89" stroke-width="58"/>
 </g></g>
 <g transform="translate(56 56)" stroke="#f6f8fa" stroke-width="3.2"><path class="blip" d="M-44 -44l-6 -6M-29 -50l-2 -6M-50 -29l-6 -2M38 47l5 6M47 36l7 3"/></g>
-<text fill="#f6f8fa" x="119" y="77" font-size="61" font-weight="790" letter-spacing="-2.7" word-spacing="2">Just Do</text>
+<text fill="#f6f8fa" x="119" y="77" textLength="202" lengthAdjust="spacing" font-size="61" font-weight="790" letter-spacing="-2.7" word-spacing="2">Just Do</text>
 </svg>
