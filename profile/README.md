@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Less friction. More done.</strong><br>
-  Two tiny macOS apps for tasks and screenshots.
+  Two tiny macOS apps for tasks, screenshots, and screen recordings.
 </p>
 
 <p align="center">
@@ -24,6 +24,11 @@
   <a href="https://github.com/just-do-apps/Just-Shot-Releases"><strong>Just Shot</strong></a>
   <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/just-do-apps/Just-Shot-Releases?label=&amp;color=494a50&amp;style=flat" alt="Just Shot latest release" align="absmiddle"></a>
   &nbsp; <a href="https://github.com/just-do-apps/Just-Shot-Releases/releases/latest/download/JustShot.dmg">Download DMG ↓</a>
+</p>
+
+<p align="center">
+  <strong>Just Shot</strong> · Press ⌃⌥S to take a screenshot or ⌃⌥R to record a walkthrough.<br>
+  Preview the loop, then copy a GIF or MP4, save it to a folder, or do both.
 </p>
 
 <p align="center">
